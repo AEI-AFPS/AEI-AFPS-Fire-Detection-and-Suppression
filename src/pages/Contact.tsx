@@ -27,8 +27,8 @@ const contactItems = [
     icon: Mail,
     title: 'Email',
     content: (
-      <a href="mailto:Support@aeiafps" className="hover:text-flame-orange transition-colors">
-        info@aei-afps.com
+      <a href="mailto:Support@aeiafps.com" className="hover:text-flame-orange transition-colors">
+        Support@aeiafps.com
       </a>
     ),
     sub: "We'll respond within 24 hours",
