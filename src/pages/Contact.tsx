@@ -27,7 +27,7 @@ const contactItems = [
     icon: Mail,
     title: 'Email',
     content: (
-      <a href="mailto:manitejagaddam1@gmail.com" className="hover:text-flame-orange transition-colors">
+      <a href="mailto:Support@aeiafps" className="hover:text-flame-orange transition-colors">
         info@aei-afps.com
       </a>
     ),
